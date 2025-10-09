@@ -9,6 +9,7 @@ import { Example02PropertyBindingComponent } from './example02-property-binding/
 import { Example03EventBildingComponent } from './example03-event-bilding/example03-event-bilding.component';
 import { Example04TwoWayDataBildingComponent } from './example04-two-way-data-bilding/example04-two-way-data-bilding.component';
 import { NgifComponent } from './example06-directives/ngif/ngif.component';
+import { NgforComponent } from './example06-directives/ngfor/ngfor.component';
 
 @NgModule({
   declarations: [
@@ -17,7 +18,8 @@ import { NgifComponent } from './example06-directives/ngif/ngif.component';
     Example02PropertyBindingComponent,
     Example03EventBildingComponent,
     Example04TwoWayDataBildingComponent,
-    NgifComponent
+    NgifComponent,
+    NgforComponent
   ],
   imports: [
     BrowserModule,

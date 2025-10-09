@@ -1,0 +1,8 @@
+<h1>ngfor works!</h1>
+
+<ul>
+    <li *ngFor="let value of lista; last as isLast; even as isEven; index as i;" 
+        [ngStyle]="styles(isLast, isEven)">
+        {{ 'indice: ' + i + ' - valor: ' + value }}
+    </li>
+</ul>
