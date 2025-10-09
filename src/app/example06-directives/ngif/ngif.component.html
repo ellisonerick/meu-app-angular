@@ -1,0 +1,11 @@
+<h1>ngif works!</h1>
+<input type="checkbox" [(ngModel)]="isShow">Exibir Lista?
+<ul *ngIf="isShow; else elseShow;">
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>Item 3</li>
+    <li>Item 4</li>
+</ul>
+<ng-template #elseShow>
+    <p>Não há itens.</p>
+</ng-template>

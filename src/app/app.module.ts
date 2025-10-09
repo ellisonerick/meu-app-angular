@@ -8,6 +8,7 @@ import { Example01InterpolationComponent } from './example01-interpolation/examp
 import { Example02PropertyBindingComponent } from './example02-property-binding/example02-property-binding.component';
 import { Example03EventBildingComponent } from './example03-event-bilding/example03-event-bilding.component';
 import { Example04TwoWayDataBildingComponent } from './example04-two-way-data-bilding/example04-two-way-data-bilding.component';
+import { NgifComponent } from './example06-directives/ngif/ngif.component';
 
 @NgModule({
   declarations: [
@@ -15,7 +16,8 @@ import { Example04TwoWayDataBildingComponent } from './example04-two-way-data-bi
     Example01InterpolationComponent,
     Example02PropertyBindingComponent,
     Example03EventBildingComponent,
-    Example04TwoWayDataBildingComponent
+    Example04TwoWayDataBildingComponent,
+    NgifComponent
   ],
   imports: [
     BrowserModule,
