@@ -20,6 +20,13 @@ export class NgforComponent implements OnInit {
     'Item 10'
   ];
 
+  tecnologias = [
+    'Angular',
+    'React',
+    'Vue',
+    'Svelte'
+  ]
+
   constructor() { }
 
   ngOnInit(): void {
