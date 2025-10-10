@@ -10,6 +10,7 @@ import { Example03EventBildingComponent } from './example03-event-bilding/exampl
 import { Example04TwoWayDataBildingComponent } from './example04-two-way-data-bilding/example04-two-way-data-bilding.component';
 import { NgifComponent } from './example06-directives/ngif/ngif.component';
 import { NgforComponent } from './example06-directives/ngfor/ngfor.component';
+import { NgswitchComponent } from './example06-directives/ngswitch/ngswitch.component';
 
 @NgModule({
   declarations: [
@@ -19,7 +20,8 @@ import { NgforComponent } from './example06-directives/ngfor/ngfor.component';
     Example03EventBildingComponent,
     Example04TwoWayDataBildingComponent,
     NgifComponent,
-    NgforComponent
+    NgforComponent,
+    NgswitchComponent
   ],
   imports: [
     BrowserModule,

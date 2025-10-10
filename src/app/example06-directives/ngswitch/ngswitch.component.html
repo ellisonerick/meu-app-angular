@@ -1,0 +1,17 @@
+<h1>ngswitch works!</h1><br>
+
+<select [(ngModel)]="opcao">
+    <option value="">Selecione uma opção.</option>
+    <option value="A">Opção A!</option>
+    <option value="B">Opção B!</option>
+    <option value="C">Opção C!</option>
+</select>
+
+<hr>
+
+<div [ngSwitch]="opcao">
+    <p *ngSwitchCase="'A'">Você escolheu a <strong>Opção A</strong> ✅</p>
+    <p *ngSwitchCase="'B'">Você escolheu a <strong>Opção B</strong> ✅</p>
+    <p *ngSwitchCase="'C'">Você escolheu a <strong>Opção C</strong> ✅</p>
+
+</div>
